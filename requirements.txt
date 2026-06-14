@@ -1,0 +1,10 @@
+fastapi==0.115.6
+uvicorn==0.34.0
+python-multipart==0.0.19
+psutil==7.0.0
+opencv-python==4.10.0.84
+numpy==2.2.0
+librosa==0.10.2
+openai-whisper
+requests==2.32.3
+moviepy==2.2.1
